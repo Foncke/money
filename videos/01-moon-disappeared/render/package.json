@@ -1,0 +1,15 @@
+{
+  "name": "moon-disappeared-render",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "render:standard": "node render.mjs --quality standard",
+    "render:test": "node render.mjs --to 180 --out ../render-test.mp4"
+  },
+  "dependencies": {
+    "ffmpeg-static": "5.2.0",
+    "playwright-core": "1.49.1",
+    "three": "0.160.0"
+  }
+}
